@@ -1,0 +1,6 @@
+{
+  "name": "Glow Goddess Fine Jewelry",
+  "description": "An ultra-premium, interactive fine jewelry digital boutique presenting the signature collection of designer Simi. Experience quiet luxury, glowing golden filigree aesthetics, and real-time interaction.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

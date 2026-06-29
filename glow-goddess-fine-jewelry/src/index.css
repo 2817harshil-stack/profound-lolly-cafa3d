@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@300;400;500;600;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@200;300;400;500;600;700&family=JetBrains+Mono:wght@100;300;400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Cinzel", serif;
+  --font-signature: "Great Vibes", cursive;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom global luxury styles */
+body {
+  background-color: #060b13; /* Deep dark luxury background */
+  color: #f1f5f9; /* Light default text */
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scrollbar-color: #dfb689 rgba(0,0,0,0.02);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #dfb689;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a059;
+}
+
+/* 1. Exquisite Midnight Blue Marble Theme (For Her / Women's) */
+.midnight-blue-marble {
+  background-color: #040914; /* Deep rich midnight sapphire blue */
+  background-image:
+    /* Deep rich navy & twilight depth gradients */
+    radial-gradient(circle at 15% 20%, rgba(13, 27, 42, 0.9) 0%, transparent 60%),
+    radial-gradient(circle at 85% 80%, rgba(10, 35, 66, 0.8) 0%, transparent 65%),
+    radial-gradient(circle at 50% 50%, rgba(223, 182, 137, 0.1) 0%, transparent 70%),
+    /* Exquisite Gold, Bronze, and White Marble Veins SVG */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1000 1000'%3E%3Cg opacity='0.45'%3E%3Cpath d='M-10,150 Q120,80 250,220 T520,90 T780,410 T1010,320' fill='none' stroke='%23dfb689' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M-10,150 L80,100 L180,240 L350,150 L520,310 L700,200 L900,380 L1010,320' fill='none' stroke='%23ffffff' stroke-width='0.75' stroke-linecap='round' opacity='0.4'/%3E%3Cpath d='M250,220 Q180,350 290,480 T150,750 T310,950' fill='none' stroke='%23dfb689' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M520,90 Q400,280 490,450 T620,800' fill='none' stroke='%23ffffff' stroke-width='0.9' stroke-linecap='round' opacity='0.3'/%3E%3Cpath d='M780,410 Q650,550 780,680 T680,950' fill='none' stroke='%23c5a059' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M780,680 Q880,720 920,880 T1010,900' fill='none' stroke='%23dfb689' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpath d='M120,80 Q250,50 310,0' fill='none' stroke='%23dfb689' stroke-width='0.75' stroke-linecap='round'/%3E%3Cpath d='M700,200 Q820,100 880,0' fill='none' stroke='%23c5a059' stroke-width='0.75' stroke-linecap='round'/%3E%3Cpath d='M150,750 Q50,780 0,820' fill='none' stroke='%23dfb689' stroke-width='0.75' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+/* 2. Verde Alpi Marble Background Theme (For Him / Men's) */
+.verde-alpi-marble {
+  background-color: #10150e; /* Deep rich dark olive-green base */
+  background-image:
+    /* Rich organic marble depth gradients resembling Alpi stone */
+    radial-gradient(circle at 20% 15%, rgba(26, 42, 28, 0.7) 0%, transparent 60%),
+    radial-gradient(circle at 80% 85%, rgba(12, 21, 14, 0.8) 0%, transparent 65%),
+    radial-gradient(circle at 50% 50%, rgba(223, 182, 137, 0.08) 0%, transparent 70%),
+    /* Exquisite Gold, Bronze, and White Marble Veins SVG */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1000 1000'%3E%3Cg opacity='0.35'%3E%3Cpath d='M-10,150 Q120,80 250,220 T520,90 T780,410 T1010,320' fill='none' stroke='%23dfb689' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M-10,150 L80,100 L180,240 L350,150 L520,310 L700,200 L900,380 L1010,320' fill='none' stroke='%23ffffff' stroke-width='0.75' stroke-linecap='round' opacity='0.4'/%3E%3Cpath d='M250,220 Q180,350 290,480 T150,750 T310,950' fill='none' stroke='%23dfb689' stroke-width='1.2' stroke-linecap='round'/%3E%3Cpath d='M520,90 Q400,280 490,450 T620,800' fill='none' stroke='%23ffffff' stroke-width='0.9' stroke-linecap='round' opacity='0.3'/%3E%3Cpath d='M780,410 Q650,550 780,680 T680,950' fill='none' stroke='%23c5a059' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M780,680 Q880,720 920,880 T1010,900' fill='none' stroke='%23dfb689' stroke-width='1' stroke-linecap='round'/%3E%3Cpath d='M120,80 Q250,50 310,0' fill='none' stroke='%23dfb689' stroke-width='0.75' stroke-linecap='round'/%3E%3Cpath d='M700,200 Q820,100 880,0' fill='none' stroke='%23c5a059' stroke-width='0.75' stroke-linecap='round'/%3E%3Cpath d='M150,750 Q50,780 0,820' fill='none' stroke='%23dfb689' stroke-width='0.75' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
